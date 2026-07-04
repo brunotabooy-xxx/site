@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold-400: #d8b87a;
+  --color-gold-500: #C5A059;
+  --color-gold-600: #8C6D34;
+  --color-gold-premium: #C5A059;
+  --color-gold-premium-light: #d8b87a;
+  --color-gold-premium-dark: #8C6D34;
+  
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Playfair Display', ui-serif, Georgia, serif;
+
+  --animate-pulse-slow: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-float: float 6s ease-in-out infinite;
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-[#1A1A1A]/60 backdrop-blur-xl border border-[#C5A059]/15 shadow-[0_8px_32px_0_rgba(0,0,0,0.37)];
+  }
+  
+  .glass-card {
+    @apply bg-[#1A1A1A] border border-white/5 hover:border-[#C5A059] hover:bg-[#222222] transition-all duration-300;
+  }
+
+  .text-gradient-gold {
+    @apply text-[#C5A059];
+  }
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+html, body {
+  background-color: #080808;
+  color: #E5E5E5;
+}
